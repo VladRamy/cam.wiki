@@ -1,4 +1,5 @@
 Научные статьи:
+
 1.Современный метод оценки качества изображений
 https://cyberleninka.ru/article/n/sovremennyy-metod-otsenki-kachestva-izobrazheniya/viewer
 
