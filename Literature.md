@@ -3,8 +3,7 @@
 https://cyberleninka.ru/article/n/sovremennyy-metod-otsenki-kachestva-izobrazheniya/viewer
 
 2.Оценка качества цифровых изображений
-https:
-//cyberleninka.ru/article/n/otsenka-kachestva-tsifrovyh-izobrazheniy-1/viewer
+https://cyberleninka.ru/article/n/otsenka-kachestva-tsifrovyh-izobrazheniy-1/viewer
 
 3.Оценка качества входных изображений  
 в системах распознавания видеопотока1 
