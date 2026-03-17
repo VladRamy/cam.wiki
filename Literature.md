@@ -13,3 +13,7 @@ http://www.jitcs.ru/index.php?option=com_content&view=article&id=585
 
 4.Метод сопоставления изображений с эталонами как метод идентификации подвижных наземных объектов
 https://cyberleninka.ru/article/n/metod-sopostavleniya-izobrazheniy-s-etalonami-kak-metod-identifikatsii-podvizhnyh-nazemnyh-obektov?ysclid=mmuttt2v5b241040136
+
+5.Параметры качества изображения: Краткий обзор и анализ применимости
+https://masters.donntu.ru/2019/fknt/kislovskaya/library/10_eng.htm?ysclid=mmuu9a53yl188803362
+
